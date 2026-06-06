@@ -1,0 +1,106 @@
+body{
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+nav{
+    background-color: black;
+    padding: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 20px;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+h1{
+    color: red;
+    padding: 20px;
+    border: 5px solid red;
+    margin: 20px;
+}
+
+h2{
+    color: green;
+}
+
+h3{
+    color: blue;
+}
+#p1{
+    font-style: italic;
+    font-size: 25px;
+}
+
+#p2{
+    font-style: normal;
+    font-size: 20px;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+video{
+    width: 400px;
+    height: 300px;
+}
+
+ol{
+    list-style-type: upper-roman;
+}
+table{
+    border-collapse: collapse;
+    width: 60%;
+}
+
+table, th, td{
+    border: 2px solid black;
+}
+
+th, td{
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background-color: lightblue;
+}
+
+input{
+    padding: 5px;
+}
+
+button{
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: aqua;
+    color: black;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: 33% 33% 34%;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.grid div{
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid black;
+}
