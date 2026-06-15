@@ -1,106 +1,91 @@
-body{
-    background-color: white;
+body {
     font-family: Arial, sans-serif;
-}
-
-nav{
-    background-color: black;
-    padding: 15px;
-}
-
-nav a{
-    color: white;
-    text-decoration: none;
-    margin-right: 20px;
-    font-size: 20px;
-}
-
-nav a:hover{
-    color: yellow;
-}
-
-h1{
-    color: red;
     padding: 20px;
-    border: 5px solid red;
-    margin: 20px;
+    background-color: blue;
 }
 
-h2{
-    color: green;
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
 }
 
-h3{
-    color: blue;
-}
-#p1{
-    font-style: italic;
-    font-size: 25px;
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
 }
 
-#p2{
-    font-style: normal;
-    font-size: 20px;
+@media (min-width: 768px) {
+    nav {
+        flex-direction: row;
+        gap: 30px;
+    }
 }
 
-img{
-    width: 300px;
-    height: 300px;
-    border-radius: 50%;
-}
-video{
-    width: 400px;
-    height: 300px;
-}
-
-ol{
-    list-style-type: upper-roman;
-}
-table{
-    border-collapse: collapse;
-    width: 60%;
-}
-
-table, th, td{
-    border: 2px solid black;
-}
-
-th, td{
-    padding: 10px;
+h1 {
     text-align: center;
 }
 
-th{
-    background-color: lightblue;
+img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50px;
 }
 
-input{
-    padding: 5px;
+video {
+    width: 50vw;
+    padding: 10px;
+    background-color: purple;
+    display: block;
+    margin-bottom: 20px;
 }
 
-button{
-    background-color: blue;
+table {
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+th {
+    background-color: lightgray;
+    font-weight: bold;
+}
+
+button {
+    background-color: purple;
     color: white;
-    padding: 10px 20px;
     border: none;
+    padding: 10px 20px;
+    margin: 20px;
     cursor: pointer;
 }
 
-button:hover{
-    background-color: aqua;
-    color: black;
+button:hover {
+    background-color: darkmagenta;
 }
 
-.grid{
+.grid-container {
     display: grid;
-    grid-template-columns: 33% 33% 34%;
+    grid-template-columns: repeat(4, 1fr);
     gap: 10px;
     margin-top: 20px;
 }
 
-.grid div{
-    background-color: lightblue;
+.box {
+    border: 1px solid black;
     padding: 20px;
     text-align: center;
-    border: 1px solid black;
+}
+
+@media (max-width: 767px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
